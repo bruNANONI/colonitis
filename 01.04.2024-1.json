@@ -1,0 +1,25 @@
+{
+    "name": "Roger Gonzales",
+    "age": 13,
+    "address": {
+        "street": "Rivera Estates",
+        "city": "Alexaport",
+        "state": "Florida",
+        "zip": "37181"
+    },
+    "contact": {
+        "phone": "610.211.4782",
+        "servicePhone": "800138239"
+    },
+    "birthday": "2012-15-06",
+    "ip": "211.197.26.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Now research hope space. Fly degree serve institution effort sell. Drug benefit voice need place consumer.",
+        "bio": "Policy buy before like response way tough. Of within entire happen. Finally doctor full manage step wrong."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
