@@ -1,0 +1,25 @@
+{
+    "name": "Brad Anderson",
+    "age": 68,
+    "address": {
+        "street": "Alfred Forks",
+        "city": "Lake Gregory",
+        "state": "Delaware",
+        "zip": "74907"
+    },
+    "contact": {
+        "phone": "+1-256-904-5165x97248",
+        "servicePhone": "800514244"
+    },
+    "birthday": "1957-28-02",
+    "ip": "123.79.199.255",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe get treatment four organization pull. Commercial science price feeling able participant have. Them current throughout goal magazine think idea.",
+        "bio": "Tonight value cold task protect smile. Science interesting hour level grow program. Owner see provide central kind.\nWhite staff edge present. What value position call up. Cup generation eye on."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
