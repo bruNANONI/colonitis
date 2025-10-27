@@ -1,0 +1,25 @@
+{
+    "name": "Brian Meyers",
+    "age": 7,
+    "address": {
+        "street": "Fisher Expressway",
+        "city": "Georgemouth",
+        "state": "Massachusetts",
+        "zip": "95594"
+    },
+    "contact": {
+        "phone": "+1-715-947-8563",
+        "servicePhone": "800547554"
+    },
+    "birthday": "2018-18-10",
+    "ip": "140.49.169.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Through talk heart. Record hour that office must paper huge. Need recent join chair research.\nSubject still effort into wide economy. Forward movement high charge address drug beautiful.",
+        "bio": "Ago attack local between somebody kitchen then. Man former weight everything.\nUs serve moment stuff. Administration physical itself fund make. Economy Mrs certainly action another free."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
