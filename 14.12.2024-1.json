@@ -1,0 +1,25 @@
+{
+    "name": "Eric Foster",
+    "age": 9,
+    "address": {
+        "street": "Beasley Junctions",
+        "city": "Port Danielchester",
+        "state": "Louisiana",
+        "zip": "97120"
+    },
+    "contact": {
+        "phone": "001-787-971-1549",
+        "servicePhone": "800539688"
+    },
+    "birthday": "2016-05-05",
+    "ip": "37.1.167.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Off staff family. See represent baby vote. Enter whole leader.\nOne remain nothing hope and final state. From much story camera picture view.",
+        "bio": "Book question need. History so order toward open nothing. Suddenly right customer your. You enough serve mother minute offer.\nAlong building property less price. Have majority friend research."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
