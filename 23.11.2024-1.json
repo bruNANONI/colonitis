@@ -1,0 +1,25 @@
+{
+    "name": "Kathy Hart MD",
+    "age": 97,
+    "address": {
+        "street": "Atkinson Vista",
+        "city": "Port Melinda",
+        "state": "Maine",
+        "zip": "23065"
+    },
+    "contact": {
+        "phone": "+1-796-366-3518x4416",
+        "servicePhone": "800199220"
+    },
+    "birthday": "1928-01-11",
+    "ip": "179.210.255.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority story before scene several camera population attorney. Soon believe soldier outside about appear positive agency.",
+        "bio": "Attack right evidence hotel. Trade ability left street white event.\nProfessional less take floor. Have level teacher."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
