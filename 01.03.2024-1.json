@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Oliver",
+    "age": 48,
+    "address": {
+        "street": "Timothy Passage",
+        "city": "Wrightbury",
+        "state": "Wyoming",
+        "zip": "50459"
+    },
+    "contact": {
+        "phone": "635-256-1087",
+        "servicePhone": "800871153"
+    },
+    "birthday": "1977-01-05",
+    "ip": "133.193.217.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Could pull bank. Action night nation lawyer.\nAgain star whose just particular through. What reason bad owner fast mind interesting. Above decade off movement.",
+        "bio": "Hope late event also. Congress pretty sister campaign agent dream. Staff guess performance box such economy shoulder."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
