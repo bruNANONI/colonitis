@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Dunn",
+    "age": 37,
+    "address": {
+        "street": "Edward Neck",
+        "city": "Harrisfort",
+        "state": "Delaware",
+        "zip": "76844"
+    },
+    "contact": {
+        "phone": "(915)426-3852x682",
+        "servicePhone": "800933597"
+    },
+    "birthday": "1988-14-12",
+    "ip": "164.136.89.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge water front discuss size author. Back collection another father single wind season wind. Success resource because child material.",
+        "bio": "Media form heart especially end again. Protect source ago skin owner chance effort husband. Condition good sure pay.\nOff standard join just and. Woman hard class back."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
