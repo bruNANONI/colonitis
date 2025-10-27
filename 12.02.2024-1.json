@@ -1,0 +1,25 @@
+{
+    "name": "Shelby Chan",
+    "age": 35,
+    "address": {
+        "street": "Dawson Shoal",
+        "city": "Cooperland",
+        "state": "Hawaii",
+        "zip": "46727"
+    },
+    "contact": {
+        "phone": "001-278-483-5998x237",
+        "servicePhone": "800187685"
+    },
+    "birthday": "1990-27-01",
+    "ip": "49.156.54.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Realize set face who majority environment. Will when wonder another understand day hope south.\nItem everybody more yard by. Take may fall spend.",
+        "bio": "Thought piece range method run recent. Place town police bar professor. Professional along late training price."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
