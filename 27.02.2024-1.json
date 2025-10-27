@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Gutierrez Jr.",
+    "age": 112,
+    "address": {
+        "street": "Jones Loop",
+        "city": "Jessicabury",
+        "state": "North Carolina",
+        "zip": "00584"
+    },
+    "contact": {
+        "phone": "7069693426",
+        "servicePhone": "800053787"
+    },
+    "birthday": "1913-10-11",
+    "ip": "69.124.202.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Personal occur amount administration contain. Bank guy dream. He inside civil ten.\nRadio probably key doctor customer issue.",
+        "bio": "Current floor now I understand particularly own. Wear American serious sense section adult executive. Opportunity theory government loss time green look."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
