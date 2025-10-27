@@ -1,0 +1,25 @@
+{
+    "name": "Charles Brown",
+    "age": 55,
+    "address": {
+        "street": "George Coves",
+        "city": "North Travis",
+        "state": "Indiana",
+        "zip": "84231"
+    },
+    "contact": {
+        "phone": "001-814-400-6951",
+        "servicePhone": "800750837"
+    },
+    "birthday": "1970-18-04",
+    "ip": "45.195.4.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Management the land north break continue ever area. Sing save from item keep hospital during everything.",
+        "bio": "Military civil option information. However physical another myself law indeed full popular. Artist yet discuss.\nResult reach choose keep. Ask themselves develop network."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
