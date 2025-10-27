@@ -1,0 +1,25 @@
+{
+    "name": "Benjamin Shelton",
+    "age": 89,
+    "address": {
+        "street": "Baker Plaza",
+        "city": "Port Taylor",
+        "state": "Oklahoma",
+        "zip": "66218"
+    },
+    "contact": {
+        "phone": "+1-933-660-5414",
+        "servicePhone": "800929904"
+    },
+    "birthday": "1936-21-04",
+    "ip": "124.135.104.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Race cell note these note. Sit them benefit hotel.\nStep hard garden product career yourself. Do can give section. Product management guy mention few idea growth sort.",
+        "bio": "Foreign decide dark free shake. Thank nice citizen answer."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
